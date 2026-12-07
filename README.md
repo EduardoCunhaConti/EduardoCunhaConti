@@ -39,36 +39,8 @@ Conquistar meu **primeiro emprego na área de Dados**, aplicando o que construí
 
 ## 📂 Projetos
 
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| 🛒 [**Ecommerce-Data-Analysis**](https://github.com/EduardoCunhaConti/Ecommerce-Data-Analysis) | Projeto de Ciência de Dados: ETL, KPIs, dashboards e modelos de Machine Learning com os datasets Amazon Sales e Olist. | Python, pandas, scikit-learn |
-| 📉 [**Challenge-Alura-TelecomX-Parte-2**](https://github.com/EduardoCunhaConti/Challenge-Alura-TelecomX-Parte-2) | Previsão de churn de clientes com Regressão Logística e Random Forest (cerca de 79% de acurácia no teste). | Python, scikit-learn, Seaborn |
-| 🔎 [**Challenge-Alura-TelecomX**](https://github.com/EduardoCunhaConti/Challenge-Alura-TelecomX) | Análise exploratória de evasão de clientes: contratos mensais chegam a 42,7% de churn, contra 2,8% nos de dois anos. | Python, pandas, Matplotlib |
-| 🏬 [**Challenge-Alura-Store**](https://github.com/EduardoCunhaConti/Challenge-Alura-Store) | Comparação de quatro lojas por faturamento, categorias, avaliações e frete, com recomendação de qual vender. | Python, pandas |
-| 🎬 [**LocalStream**](https://github.com/EduardoCunhaConti/LocalStream) | Projeto pessoal: plataforma de streaming que transforma uma pasta de vídeos locais em um catálogo acessível pelo navegador. | Python, FastAPI, SQLAlchemy, JavaScript |
-
-> Os desafios **Challenge-Alura** fazem parte da trilha de Data Science do programa **ONE (Oracle Next Education × Alura)**.
-
-## 📂 Projetos
-
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/EduardoCunhaConti/PortfolioHub">PortfolioHub</a></h3>
-      <img src="https://img.shields.io/badge/Tipo-Portf%C3%B3lio-f59e0b?style=flat-square" alt="Tipo: portfólio">
-      <img src="https://img.shields.io/github/v/tag/EduardoCunhaConti/PortfolioHub?style=flat-square&label=vers%C3%A3o&color=38bdf8" alt="Última versão">
-      <p>Hub central do meu portfólio: site em GitHub Pages, projetos organizados em pastas, documentação e versionamento por tags.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-      </p>
-      <p>
-        <a href="https://github.com/EduardoCunhaConti/PortfolioHub"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório"></a>
-        <a href="https://eduardocunhaconti.github.io/PortfolioHub/"><img src="https://img.shields.io/badge/Abrir%20site-38bdf8?style=flat-square&logo=githubpages&logoColor=white" alt="Abrir o site"></a>
-      </p>
-    </td>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/EduardoCunhaConti/Ecommerce-Data-Analysis">Ecommerce-Data-Analysis</a></h3>
       <img src="https://img.shields.io/badge/Tipo-Acad%C3%AAmico-38bdf8?style=flat-square" alt="Tipo: acadêmico">
