@@ -4,7 +4,8 @@
 
 <br>
 
-<a href="#-projetos"><img src="https://img.shields.io/badge/Projetos-ver%20lista-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Ver projetos"></a><a href="https://www.linkedin.com/in/eduardo-conti"><img src="https://img.shields.io/badge/LinkedIn-eduardo--conti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="#-projetos"><img src="https://img.shields.io/badge/Projetos-ver%20lista-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Ver projetos"></a>
+<a href="https://www.linkedin.com/in/eduardo-conti"><img src="https://img.shields.io/badge/LinkedIn-eduardo--conti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:eduardodacunhaconti@gmail.com"><img src="https://img.shields.io/badge/E--mail-entrar%20em%20contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 
 </div>
