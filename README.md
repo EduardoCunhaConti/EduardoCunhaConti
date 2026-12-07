@@ -43,13 +43,16 @@ Conquistar meu **primeiro emprego na área de Dados**, aplicando o que construí
   <tr>
     <td colspan="2" valign="top">
       <h3>🛒 <a href="https://github.com/EduardoCunhaConti/Ecommerce-Data-Analysis">Ecommerce-Data-Analysis</a></h3>
+      <img src="https://img.shields.io/badge/Em-destaque-f59e0b?style=flat-square" alt="Em destaque">
       <img src="https://img.shields.io/badge/Tipo-Acad%C3%AAmico-38bdf8?style=flat-square" alt="Tipo: acadêmico">
       <img src="https://img.shields.io/badge/Datasets-Amazon%20%2B%20Olist-818cf8?style=flat-square" alt="Datasets: Amazon e Olist">
-      <p>Projeto de Ciência de Dados: ETL, KPIs, dashboards e modelos de Machine Learning sobre dois datasets de e-commerce.</p>
+      <p>Projeto da disciplina de Ciência de Dados: ETL e limpeza de dois datasets de e-commerce, construção de KPIs, dashboards e modelos de Machine Learning (regressão linear e logística, árvore de decisão, K-Means e DBSCAN).</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
         <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+        <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square" alt="Matplotlib">
         <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn">
       </p>
       <p>
