@@ -41,7 +41,7 @@ Conquistar meu **primeiro emprego na área de Dados**, aplicando o que construí
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>🛒 <a href="https://github.com/EduardoCunhaConti/Ecommerce-Data-Analysis">Ecommerce-Data-Analysis</a></h3>
       <img src="https://img.shields.io/badge/Tipo-Acad%C3%AAmico-38bdf8?style=flat-square" alt="Tipo: acadêmico">
       <img src="https://img.shields.io/badge/Datasets-Amazon%20%2B%20Olist-818cf8?style=flat-square" alt="Datasets: Amazon e Olist">
